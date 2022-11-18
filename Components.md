@@ -54,27 +54,13 @@
 <td>Sets summary text for Basic Accordion.</td>
 </tr>
 <tr>
-<td><code>bodyArr</code></td>
+<td><code>contentArr</code></td>
 <td><code>array</code></td>
 <td><code></code></td>
-<td>Each array index value generates a paragraph containing the index value.</td>
-</tr>
-<tr>
-<td><code>contentObj</code></td>
-<td><code>array</code></td>
-<td><code></code></td>
-<td>Each array index contains an Object with 'heading' and 'content' key value pairs.</td>
+<td>
+  <p>For Basic Accordion: Each array index generates a paragraph containing the array index value.</p>
+  <p>For Accordion List: Each array index contains an Object with 'heading' and 'content' key value pairs.</p>
+  </td>
 </tr>
 </table>
 </div> 
-
-## Alert
-The Alert component is dynamic and can generate different alerts based on the `alertLevel` value. Hyperlinks can be added by including `buttonHref` and `buttonText` values.  
-```
-<Alert
-  alertLevel={'info'}
-  alertText={'We\'ve made some changes that might impact your experience.'}
-  buttonHref={'https://google.com'}
-  buttonText={'Learn more'}
-/>
-``` 
