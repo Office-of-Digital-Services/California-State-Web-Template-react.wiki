@@ -7,7 +7,7 @@ The Accordion component is dynamic and can generate a Basic Accordion or Accordi
   bodyArr={['Here is some text for body #1', 'Here is more text for another paragraph']}
 />
 `
-   
+   ### Accordion List
 `
 <Accordion
   type={'list'}
