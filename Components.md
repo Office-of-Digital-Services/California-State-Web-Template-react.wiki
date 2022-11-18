@@ -1,5 +1,7 @@
 ## Accordion
-The Accordion component is dynamic and can generate a Basic Accordion or Accordion list depending on the value of the `type` prop.
+The Accordion component is dynamic and can generate a Basic Accordion or Accordion list depending on the value of the `type` prop.   
+Props:   
+
 ### Basic Accordion
 `
 <Accordion
@@ -7,7 +9,8 @@ The Accordion component is dynamic and can generate a Basic Accordion or Accordi
   bodyArr={['Here is some text for body #1', 'Here is more text for another paragraph']}
 />
 `
-   ### Accordion List
+   
+### Accordion List
 `
 <Accordion
   type={'list'}
@@ -21,4 +24,14 @@ The Accordion component is dynamic and can generate a Basic Accordion or Accordi
           }
           ]}
         />
+`   
+## Alert
+The Alert component is dynamic and can generate different alerts based on the `alertLevel` value. Hyperlinks can be added by including `buttonHref` and `buttonText` values.  
 `
+<Alert
+          alertLevel={'info'}
+          alertText={'We\'ve made some changes that might impact your experience.'}
+          buttonHref={'https://google.com'}
+          buttonText={'Learn more'}
+        />
+` 
