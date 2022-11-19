@@ -84,5 +84,37 @@ The Alert component is dynamic and can generate different alerts based on the `a
 <th>Default</th>
 <th>Description</th>
 </tr>
+<tr>
+<td><code>alertLevel</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets styling based on alert level value
+<ul>
+<li>info</li>
+<li>warning</li>
+<li>danger</li>
+<li>success</li>
+<li>severe</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td><code>alertText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets the alert text to display</td>
+</tr>
+<tr>
+<td><code>buttonHref</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets the URL to visit on click</td>
+</tr>
+<tr>
+<td><code>buttonText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets the button text to display</td>
+</tr>
 </table>
 </div>
