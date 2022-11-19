@@ -66,7 +66,7 @@
 </div> 
 
 ## Alert
-The Alert component is dynamic and can generate different alerts based on the `alertLevel` value. Hyperlinks can be added by including `buttonHref` and `buttonText` values.  
+The Alert component is dynamic and can generate different Alerts based on the `alertLevel` value. Hyperlinks can be added by including `buttonHref` and `buttonText` values.  
 ```
 <Alert
   alertLevel={'info'}
@@ -88,7 +88,7 @@ The Alert component is dynamic and can generate different alerts based on the `a
 <td><code>alertLevel</code></td>
 <td><code>string</code></td>
 <td><code></code></td>
-<td>Sets styling based on alertLevel value
+<td>Sets styling based on alert level value
 <ul>
 <li>info</li>
 <li>warning</li>
@@ -115,6 +115,103 @@ The Alert component is dynamic and can generate different alerts based on the `a
 <td><code>string</code></td>
 <td><code></code></td>
 <td>Sets the button text to display</td>
+</tr>
+</table>
+
+## Blockquote
+The Blockquote component is dynamic and can generate different quote styles based on the
+### With graphic
+
+```
+<Blockquote
+  withGraphic={true}
+  quote={'Good quotes help to tell a story and enhance the credibility of a press release, news story, or speech. Words that are crafted well can leave a lasting impact on the world.'}
+  author={'Holly Zuluaga'}
+/>
+```   
+### Without graphic
+```
+<Blockquote
+  withGraphic={false}
+  quote={'Good quotes help to tell a story and enhance the credibility of a press release, news story, or speech. Words that are crafted well can leave a lasting impact on the world.'}
+  author={'Holly Zuluaga'}
+/>  
+```   
+### With image
+```
+<Blockquote
+  imageSrc={testAvatar}
+  altText={'Person\'s face'}
+  quote={'You can pair a block quote with the image of related content or the author of the quote.'}
+  author={'Author'}
+/>   
+```
+### With pulled quote
+```
+<Blockquote
+  withPulledQuote={true}
+  quote={'Good quotes help to tell a story and enhance the credibility of a press release, news story, or speech. Words that are crafted well can leave a lasting impact on the world.'}
+  author={'Holly Zuluaga'}
+/>
+```
+### With prominent styling
+```
+<Blockquote
+  isProminent={true}
+  quote={'Good quotes help to tell a story and enhance the credibility of a press release, news story, or speech. Words that are crafted well can leave a lasting impact on the world.'}
+  author={'Holly Zuluaga'}
+/>
+```
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>altText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets alt text for image</td>
+</tr>
+<tr>
+<td><code>author</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets the author's name text</td>
+</tr>
+<tr>
+<td><code>imageSrc</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets the path for image source</td>
+</tr>
+<tr>
+<td><code>isProminent</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td>Applies the <code>prominent</code> class</td>
+</tr>
+<tr>
+<td><code>quote</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets the quote text</td>
+</tr>
+<tr>
+<td><code>withGraphic</code></td>
+<td><code>Boolean</code></td>
+<td><code>true</code></td>
+<td>Applies the quotation mark icon and styling</td>
+</tr>
+<tr>
+<td><code>withPulledQuote</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td>Applies the <code>pull-quote</code> class</td>
 </tr>
 </table>
 </div>
