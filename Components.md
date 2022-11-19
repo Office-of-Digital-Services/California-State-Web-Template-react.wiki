@@ -88,7 +88,7 @@ The Alert component is dynamic and can generate different alerts based on the `a
 <td><code>alertLevel</code></td>
 <td><code>string</code></td>
 <td><code></code></td>
-<td>Sets styling based on alert level value
+<td>Sets styling based on alertLevel value
 <ul>
 <li>info</li>
 <li>warning</li>
