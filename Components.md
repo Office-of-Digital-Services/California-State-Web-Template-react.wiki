@@ -380,7 +380,7 @@ Sets Button size
 ```
 
 <div>
-<h3>Props</h3>
+<h4>Props</h4>
 <table>
 <tr>
 <th>Name</th>
@@ -419,7 +419,7 @@ Sets Button size
 ```
 
 <div>
-<h3>Props</h3>
+<h4>Props</h4>
 <table>
 <tr>
 <th>Name</th>
@@ -458,7 +458,7 @@ Sets Button size
 ```
 
 <div>
-<h3>Props</h3>
+<h4>Props</h4>
 <table>
 <tr>
 <th>Name</th>
@@ -496,7 +496,7 @@ Sets Button size
 ```
 
 <div>
-<h3>Props</h3>
+<h4>Props</h4>
 <table>
 <tr>
 <th>Name</th>
@@ -530,7 +530,7 @@ Sets Button size
 ```
 
 <div>
-<h3>Props</h3>
+<h4>Props</h4>
 <table>
 <tr>
 <th>Name</th>
@@ -576,7 +576,7 @@ Sets Button size
 ```
 
 <div>
-<h3>Props</h3>
+<h4>Props</h4>
 <table>
 <tr>
 <th>Name</th>
