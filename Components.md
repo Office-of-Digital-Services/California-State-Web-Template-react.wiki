@@ -364,3 +364,295 @@ Sets Button size
 <td><code>false</code></td>
 <td>Sets Countdown Timer color to primary or gray.</td>
 </tr>
+</table>
+</div>
+
+## Form Elements
+<p>Form Elements include components for Checkbox, DropdownMenu, FileInput, Label, RadioButton, TextArea, and TextField.</p>
+
+### Checkbox
+```
+<Checkbox
+  id={'exampleCheckbox1'}
+  checkboxText={'Option 1'}
+  checkboxValue={'1'}
+/>
+```
+
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets id for Checkbox.</td>
+</tr>
+<tr>
+<td><code>checkboxText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets text to display in Checkbox label</td>
+</tr>
+<tr>
+<td><code>checkboxValue</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets value for Checkbox</td>
+</tr>
+</table>
+</div>
+
+### Dropdown Menu
+```
+<DropdownMenu
+  id={'test_dropdown'}
+  labelText={'Custom select'}
+  optionsArr={[{ text: 'Option 1', value: '1' }, { text: 'Option 2', value: '2' }, { text: 'Option 3', value: '3' }]}
+/>
+```
+
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets id for Dropdown Menu.</td>
+</tr>
+<tr>
+<td><code>labelText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets text to display in Dropdown Menu label</td>
+</tr>
+<tr>
+<td><code>optionsArr</code></td>
+<td><code>array</code></td>
+<td><code></code></td>
+<td>An array of Objects containing <code>text</code> and <code>value</code> keys.</td>
+</tr>
+</table>
+</div>
+
+### File Input
+```
+<FileInput
+  id={'test_file_input'}
+  labelText={'Upload your file'}
+  feedbackText={'Feedback text.'}
+/>
+```
+
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets id for File Input.</td>
+</tr>
+<tr>
+<td><code>labelText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets text to display in File Input label.</td>
+</tr>
+<tr>
+<td><code>feedbackText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets feedback text for File Input.</td>
+</tr>
+</table>
+</div>
+
+### Label
+```
+<Label 
+  labelFor={'input-1'}
+  labelText={'Display text goes here'}
+/>
+```
+
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>labelFor</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Determines html tag that Label refers to. Set value to target tag's <code>id</code></td>
+</tr>
+<tr>
+<td><code>labelText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets text to display in Label.</td>
+</tr>
+</table>
+</div>
+
+### Radio Button
+```
+<RadioButton
+  id={'exampleRadio1'}
+  radioName={'test_group'}
+  radioText={'Option 1'}
+  radioValue={'1'}
+/>
+```
+
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets id for Radio Button.</td>
+</tr>
+<tr>
+<td><code>radioName</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets name for Radio Button.</td>
+</tr>
+<tr>
+<td><code>radioText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets display text for Radio Button label.</td>
+</tr>
+<tr>
+<td><code>radioValue</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets value for Radio Button.</td>
+</tr>
+</table>
+</div>
+
+### Text Area
+```
+<TextArea
+  id={'exampleInputComment'}
+  isRequired={true}
+  labelText={'Your message'}
+  subText={'Use this space for error messages or instructional text'}
+/>
+```
+
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets id for Text Area.</td>
+</tr>
+<tr>
+<td><code>isRequired</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td>Sets required attribute for Text Area.</td>
+</tr>
+<tr>
+<td><code>labelText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets display text for Text Area label.</td>
+</tr>
+<tr>
+<td><code>subText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets subtext for Text Area.</td>
+</tr>
+</table>
+</div>
+
+### Text Field
+```
+<TextField 
+  id={'InputName'}
+  isRequired={false}
+  labelText={'Full Name'}
+  placeholder={'Name'}
+/>
+```
+
+<div>
+<h3>Props</h3>
+<table>
+<tr>
+<th>Name</th>
+<th>Type</th>
+<th>Default</th>
+<th>Description</th>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets id for Text Field.</td>
+</tr>
+<tr>
+<td><code>isRequired</code></td>
+<td><code>Boolean</code></td>
+<td><code>false</code></td>
+<td>Sets required attribute for Text Field.</td>
+</tr>
+<tr>
+<td><code>labelText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets display text for Text Field label.</td>
+</tr>
+<tr>
+<td><code>placeholder</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets placeholder text for Text Field.</td>
+</tr>
+</table>
+</div>
