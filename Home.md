@@ -1,14 +1,10 @@
-## Welcome to the California-State-Web-Template-react wiki!
 ## Get Started
 Quickly begin development with three easy steps:
-<ol>
-<li>Clone the repository to your local machine.</li>
+1. Clone the repository to your local machine.
+2. Run ```npm install``` from the command line.
+3. Run ```npm start``` from the command line.
 
-
-<li>Run <code>npm install</code> from the command line.</li>
-<li>Run <code>npm start</code> from the command line.</li>
-</ol>
-<p>You should now see the "Hello world!" example page running on localhost:3000</p>
+You should now see the "Hello world!" example page running on localhost:3000
 
 ## View Examples
-<p>Check out working examples of each State Template React element here: [https://office-of-digital-services.github.io/California-State-Web-Template-react/](https://office-of-digital-services.github.io/California-State-Web-Template-react/)</p>
+Check out examples of each State Template React element here: [https://office-of-digital-services.github.io/California-State-Web-Template-react/](https://office-of-digital-services.github.io/California-State-Web-Template-react/)
