@@ -22,7 +22,7 @@
 <tr>
 <td><code>type</code></td>
 <td><code>string</code></td>
-<td><code></code></td>
+<td><code>fullspan</code></td>
 <td>Sets the type of Banner to generate.
 <ul>
 <li>fullspan</li>
