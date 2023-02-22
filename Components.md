@@ -66,13 +66,14 @@
 </div> 
 
 ## Alert
-The Alert component is dynamic and can generate different Alerts based on the `alertLevel` value. Hyperlinks can be added by including `buttonHref` and `buttonText` values.  
+The Alert component is dynamic and can generate different Alerts based on the `alertLevel` value. Hyperlinks can be added by including `href` and `linkText` values.  
 ```
 <Alert
-  alertLevel={'info'}
-  alertText={'We\'ve made some changes that might impact your experience.'}
-  buttonHref={'https://google.com'}
-  buttonText={'Learn more'}
+  alertLevel={'resolution'}
+  alertText={'Our systems are back up again.'}
+  boldText={'Fixed.'}
+  href={'https://template.webstandards.ca.gov/'}
+  linkText={'Learn more'}
 />
 ``` 
 <div>
@@ -105,16 +106,22 @@ The Alert component is dynamic and can generate different Alerts based on the `a
 <td>Sets the alert text to display</td>
 </tr>
 <tr>
-<td><code>buttonHref</code></td>
+<tr>
+<td><code>boldText</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Display bold text preceding alert text</td>
+</tr>
+<td><code>href</code></td>
 <td><code>string</code></td>
 <td><code></code></td>
 <td>Sets the URL to visit on click</td>
 </tr>
 <tr>
-<td><code>buttonText</code></td>
+<td><code>linkText</code></td>
 <td><code>string</code></td>
 <td><code></code></td>
-<td>Sets the button text to display</td>
+<td>Sets the link text to display</td>
 </tr>
 </table>
 </div>
