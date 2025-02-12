@@ -729,6 +729,7 @@ Sets Button size
 <Modal 
   bodyText={'This is the modal container\'s body'} 
   headingText={'This is the modal container\'s heading'}
+  modalId={'modal'}
 />
 ```
 
@@ -752,6 +753,12 @@ Sets Button size
 <td><code>string</code></td>
 <td><code></code></td>
 <td>Sets the text to display in the Modal heading.</td>
+</tr>
+<tr>
+<td><code>modalId</code></td>
+<td><code>string</code></td>
+<td><code></code></td>
+<td>Sets the id for the modal element.</td>
 </tr>
 </table>
 </div>
